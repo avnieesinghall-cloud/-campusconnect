@@ -1,0 +1,63 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  --cc-navy: #17243B;
+  --cc-navy-soft: #253650;
+  --cc-ivory: #F7F5F0;
+  --cc-terracotta: #D96B4B;
+  --cc-sage: #A8B5A0;
+  --cc-white: #FFFFFF;
+  --cc-muted: #7D8795;
+  --cc-border: #E9E5DD;
+  --cc-surface: #FFFFFF;
+
+  --blue: var(--cc-terracotta);
+  --blue-dark: #BD563B;
+  --ink: var(--cc-navy);
+  --muted: var(--cc-muted);
+  --border: var(--cc-border);
+  --surface: var(--cc-white);
+  --page: var(--cc-ivory);
+  --green: #64866F;
+
+  --cc-shadow-sm: 0 4px 16px rgba(23, 36, 59, 0.045);
+  --cc-shadow-md: 0 12px 32px rgba(23, 36, 59, 0.08);
+  --cc-shadow-lg: 0 24px 60px rgba(23, 36, 59, 0.12);
+
+  --cc-radius-sm: 10px;
+  --cc-radius-md: 16px;
+  --cc-radius-lg: 24px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--cc-navy);
+  background: var(--cc-ivory);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  color: white;
+  background: var(--cc-terracotta);
+}
+
+:focus-visible {
+  outline: 3px solid rgba(217, 107, 75, 0.4);
+  outline-offset: 3px;
+}

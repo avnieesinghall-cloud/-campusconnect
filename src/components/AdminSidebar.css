@@ -1,0 +1,86 @@
+.admin-sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: #fff;
+  border-right: 1px solid #e9edf5;
+  padding: 27px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+.admin-brand { display:flex; align-items:center; gap:12px; padding:0 8px 38px; }
+.admin-brand-icon { width:43px;height:43px;border-radius:14px;background:linear-gradient(135deg,#4169f5,#8055e9);color:white;display:grid;place-items:center; }
+.admin-brand strong { display:block;font-size:16px;color:#17213b;letter-spacing:-.4px; }
+.admin-brand span { display:block;font-size:9px;letter-spacing:1.7px;color:#8993a8;margin-top:4px;font-weight:800; }
+.admin-menu-label { font-size:10px;font-weight:800;letter-spacing:1.5px;color:#a0a8b8;padding:0 12px 13px; }
+.admin-nav { display:grid;gap:7px; }
+.admin-nav-link { display:flex;align-items:center;gap:13px;padding:13px 14px;border-radius:12px;text-decoration:none;color:#69758d;font-size:13px;font-weight:650;transition:.2s; }
+.admin-nav-link:hover { background:#f4f6ff;color:#4d62e8; }
+.admin-nav-link.active { background:#eef1ff;color:#4b5fe5; }
+.admin-sidebar-bottom { margin-top:auto; }
+.admin-secure-note { display:flex;gap:11px;align-items:center;background:#f6f7fc;border-radius:12px;padding:13px;color:#5268df;margin-bottom:15px; }
+.admin-secure-note strong { display:block;font-size:11px;color:#303b55; }
+.admin-secure-note span { display:block;font-size:10px;color:#929bad;margin-top:3px; }
+.admin-logout { width:100%;display:flex;align-items:center;gap:12px;border:0;background:transparent;color:#8992a5;padding:13px 14px;border-radius:10px;font-size:13px;font-weight:650;cursor:pointer; }
+.admin-logout:hover { background:#fff0f0;color:#dc5555; }
+@media(max-width:800px) {
+  .admin-sidebar { width:100%;min-height:auto;padding:14px; }
+  .admin-brand { padding-bottom:15px; }
+  .admin-menu-label,.admin-sidebar-bottom { display:none; }
+  .admin-nav { display:flex;overflow-x:auto; }
+  .admin-nav-link { white-space:nowrap;padding:10px; }
+}
+
+/* CAMPUSCONNECT PREMIUM ADMIN SIDEBAR */
+.admin-sidebar {
+  background: #fffdf9 !important;
+  border-right: 1px solid #e9e3da !important;
+  box-shadow: 5px 0 24px rgba(23,36,59,.045);
+}
+
+.admin-brand-icon {
+  background: linear-gradient(135deg,#17243b,#30435d) !important;
+  color: #f1a184 !important;
+}
+
+.admin-brand strong {
+  color: #17243b !important;
+}
+
+.admin-brand span {
+  color: #a16b58 !important;
+}
+
+.admin-nav-link {
+  color: #596579 !important;
+  border-radius: 12px !important;
+}
+
+.admin-nav-link:hover:not(.active) {
+  background: #f3f0e9 !important;
+  color: #17243b !important;
+}
+
+.admin-nav-link.active {
+  background: #17243b !important;
+  color: #ffffff !important;
+  box-shadow: inset 3px 0 #d96b4b, 0 5px 14px rgba(23,36,59,.12) !important;
+}
+
+.admin-nav-link.active svg {
+  color: #f1a184 !important;
+}
+
+.admin-secure-note {
+  background: #f7f2eb !important;
+  color: #b9573d !important;
+}
+
+.admin-secure-note strong {
+  color: #17243b !important;
+}
+
+.admin-logout:hover {
+  background: #fbece6 !important;
+  color: #b9573d !important;
+}

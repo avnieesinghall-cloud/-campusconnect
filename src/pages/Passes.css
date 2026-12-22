@@ -1,0 +1,1536 @@
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+.passes-layout {
+  min-height: 100vh;
+  display: flex;
+  background: #f7f8fc;
+  color: #292d43;
+  font-family: "DM Sans", sans-serif;
+}
+
+.passes-sidebar {
+  width: 255px;
+  min-width: 255px;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 27px 18px 18px;
+  background: #fff;
+  border-right: 1px solid #eceef4;
+  z-index: 20;
+}
+
+.passes-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 5px;
+  margin-bottom: 47px;
+}
+
+.passes-brand-icon {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #5478f5, #8056e9);
+  color: white;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.passes-brand h2 {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.passes-brand span {
+  display: block;
+  margin-top: 3px;
+  color: #9297a9;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+.passes-sidebar-label {
+  padding: 0 12px;
+  margin-bottom: 13px;
+  color: #a1a5b3;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.passes-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.passes-nav a {
+  min-height: 47px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: 10px;
+  color: #777d91;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.passes-nav a:hover {
+  color: #5369db;
+  background: #f5f6ff;
+}
+
+.passes-nav a.active {
+  color: #5369e8;
+  background: #eff1ff;
+  font-weight: 700;
+}
+
+.passes-nav-count {
+  margin-left: auto;
+  padding: 3px 8px;
+  border-radius: 20px;
+  background: #e9ebff;
+  color: #596be0;
+  font-size: 10px;
+}
+
+.passes-sidebar-bottom {
+  margin-top: auto;
+}
+
+.passes-help {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 10px;
+  margin-bottom: 19px;
+  border: 1px solid #eeeef5;
+  border-radius: 12px;
+}
+
+.passes-help-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #f0efff;
+  color: #6a67e8;
+}
+
+.passes-help strong,
+.passes-profile strong {
+  display: block;
+  color: #30344a;
+  font-size: 11px;
+}
+
+.passes-help p,
+.passes-profile span {
+  display: block;
+  margin: 4px 0 0;
+  color: #999daf;
+  font-size: 10px;
+}
+
+.passes-help > svg {
+  margin-left: auto;
+  color: #a5a9b8;
+}
+
+.passes-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 4px 0;
+  border-top: 1px solid #eff0f5;
+}
+
+.passes-avatar,
+.passes-top-avatar {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f4c5a9, #e9a8c3);
+  color: #754b62;
+  font-weight: 800;
+}
+
+.passes-avatar {
+  width: 36px;
+  height: 36px;
+  font-size: 11px;
+}
+
+.passes-profile > svg {
+  margin-left: auto;
+  color: #969bad;
+}
+
+.passes-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.passes-topbar {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 42px;
+  background: #fff;
+  border-bottom: 1px solid #eceef4;
+}
+
+.passes-breadcrumb,
+.passes-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.passes-breadcrumb {
+  color: #a0a4b2;
+  font-size: 12px;
+}
+
+.passes-breadcrumb strong {
+  color: #34384e;
+}
+
+.passes-topbar-right {
+  gap: 20px;
+}
+
+.passes-topbar-right > span {
+  color: #999daf;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.passes-notification {
+  width: 36px;
+  height: 36px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  border: 1px solid #eceef4;
+  border-radius: 10px;
+  background: #fff;
+  color: #747b91;
+}
+
+.passes-notification i {
+  width: 7px;
+  height: 7px;
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  border: 1px solid white;
+  border-radius: 50%;
+  background: #f0788d;
+}
+
+.passes-top-avatar {
+  width: 35px;
+  height: 35px;
+  font-size: 10px;
+}
+
+.passes-content {
+  max-width: 1450px;
+  margin: auto;
+  padding: 37px 42px 22px;
+}
+
+.passes-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.passes-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #858aa1;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.passes-eyebrow span {
+  width: 19px;
+  height: 2px;
+  border-radius: 5px;
+  background: #7380ed;
+}
+
+.passes-heading h1 {
+  margin: 12px 0 8px;
+  color: #22263b;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(27px, 3vw, 37px);
+  letter-spacing: -1.7px;
+  font-weight: 800;
+}
+
+.passes-heading h1 span {
+  color: #6574ed;
+}
+
+.passes-heading p {
+  max-width: 600px;
+  margin: 0;
+  color: #85899c;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.passes-secure-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 13px;
+  border: 1px solid #d9eee5;
+  border-radius: 8px;
+  background: #effaf5;
+  color: #29956e;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.passes-overview {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 35px;
+}
+
+.passes-overview-card {
+  min-height: 94px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  border: 1px solid #edeef4;
+  border-radius: 13px;
+  background: #fff;
+}
+
+.overview-icon {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+}
+
+.overview-icon.blue {
+  color: #5575e9;
+  background: #eef2ff;
+}
+
+.overview-icon.purple {
+  color: #8a65df;
+  background: #f4efff;
+}
+
+.overview-icon.green {
+  color: #35a77c;
+  background: #eaf8f1;
+}
+
+.passes-overview-card strong {
+  display: block;
+  color: #292d43;
+  font-family: "Manrope", sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.passes-overview-card span {
+  display: block;
+  margin-top: 4px;
+  color: #9296a8;
+  font-size: 10px;
+}
+
+.passes-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 17px;
+}
+
+.passes-section-heading > div > span,
+.passes-section-heading > div > span:first-child {
+  color: #858aa1;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.passes-section-heading h2 {
+  margin: 7px 0 4px;
+  color: #292d43;
+  font-family: "Manrope", sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.6px;
+}
+
+.passes-section-heading p {
+  margin: 0;
+  color: #9296a8;
+  font-size: 11px;
+}
+
+.passes-section-heading > button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+  border: 1px solid #e7e9f2;
+  border-radius: 8px;
+  background: #fff;
+  color: #656b80;
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Digital student identity card */
+
+.student-id-section {
+  margin-bottom: 37px;
+}
+
+.student-id-card {
+  min-height: 265px;
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  overflow: hidden;
+  border-radius: 17px;
+  color: #fff;
+  background: linear-gradient(112deg, #263e80 0%, #4058a4 52%, #6757b3 100%);
+  box-shadow: 0 15px 35px #354d9630;
+}
+
+.id-card-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 22px 27px;
+  position: relative;
+  overflow: hidden;
+}
+
+.id-card-left::before {
+  content: "";
+  width: 310px;
+  height: 310px;
+  position: absolute;
+  right: -120px;
+  top: -170px;
+  border: 1px solid #ffffff20;
+  border-radius: 50%;
+  box-shadow: 0 0 0 30px #ffffff0a, 0 0 0 60px #ffffff08;
+}
+
+.id-card-top {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  position: relative;
+  z-index: 1;
+}
+
+.id-logo {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #ffffff24;
+  color: white;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.id-card-top strong {
+  display: block;
+  font-family: "Manrope", sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.id-card-top span {
+  display: block;
+  margin-top: 3px;
+  color: #d2d9f5;
+  font-size: 8px;
+  letter-spacing: 1.3px;
+}
+
+.id-card-year {
+  margin-left: auto;
+  padding: 6px 10px;
+  border: 1px solid #ffffff42;
+  border-radius: 6px;
+  color: #e3e8ff;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.id-card-body {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  position: relative;
+  z-index: 1;
+  margin: 22px 0;
+}
+
+.id-photo {
+  width: 90px;
+  height: 105px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border: 2px solid #ffffff60;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #eec8c5, #c5b5e8);
+  color: #6a4f75;
+  font-family: "Manrope", sans-serif;
+  font-size: 29px;
+  font-weight: 800;
+}
+
+.id-details {
+  min-width: 0;
+}
+
+.id-label {
+  color: #c5d0f7;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.id-details h2 {
+  margin: 6px 0 17px;
+  color: #fff;
+  font-family: "Manrope", sans-serif;
+  font-size: 22px;
+  letter-spacing: 1.1px;
+}
+
+.id-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 25px;
+}
+
+.id-details-grid div span {
+  display: block;
+  margin-bottom: 4px;
+  color: #bac6ef;
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+}
+
+.id-details-grid div strong {
+  color: #fff;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.id-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 13px;
+  border-top: 1px solid #ffffff28;
+  position: relative;
+  z-index: 1;
+}
+
+.id-active {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #a9f1cf;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.id-active span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #5de0a4;
+  box-shadow: 0 0 8px #5de0a4;
+}
+
+.id-card-bottom > span {
+  color: #c4cef2;
+  font-size: 7px;
+  letter-spacing: 1.4px;
+}
+
+.id-card-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #ffffff12;
+  border-left: 1px solid #ffffff20;
+}
+
+.id-qr-label {
+  margin-bottom: 13px;
+  color: #e3e8ff;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.id-qr-container {
+  padding: 10px;
+  border-radius: 10px;
+  background: white;
+}
+
+.id-card-right > span {
+  margin-top: 10px;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.id-card-right small {
+  margin-top: 5px;
+  color: #d1d8f5;
+  font-size: 8px;
+}
+
+.id-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  color: #329875;
+}
+
+.id-note p {
+  margin: 0;
+  color: #8a91a4;
+  font-size: 10px;
+}
+
+/* Event tickets */
+
+.event-passes-section {
+  margin-bottom: 35px;
+}
+
+.pass-count {
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #eff1ff;
+  color: #626fd8;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+.event-pass-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.event-pass-card {
+  overflow: hidden;
+  border: 1px solid #eceef4;
+  border-radius: 13px;
+  background: #fff;
+  transition: 0.2s ease;
+}
+
+.event-pass-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px #20294a0d;
+}
+
+.event-pass-banner {
+  min-height: 112px;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: 16px;
+}
+
+.event-pass-banner::before,
+.event-pass-banner::after {
+  content: "";
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  border: 1px solid #ffffff30;
+  border-radius: 50%;
+}
+
+.event-pass-banner::before {
+  right: -25px;
+  top: -75px;
+  box-shadow: 0 0 0 15px #ffffff12;
+}
+
+.event-pass-banner::after {
+  right: 55px;
+  bottom: -105px;
+}
+
+.event-pass-banner.blue {
+  background: linear-gradient(120deg, #4669ce, #7293ed);
+}
+
+.event-pass-banner.purple {
+  background: linear-gradient(120deg, #7256c8, #a184e8);
+}
+
+.event-pass-banner.orange {
+  background: linear-gradient(120deg, #d77c55, #f0ac78);
+}
+
+.event-pass-category {
+  position: relative;
+  z-index: 1;
+  padding: 6px 9px;
+  border: 1px solid #ffffff55;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+}
+
+.event-pass-symbol {
+  position: relative;
+  z-index: 1;
+  color: #ffffff80;
+  font-family: "Manrope", sans-serif;
+  font-size: 50px;
+  font-weight: 800;
+}
+
+.event-pass-sparkle {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  color: #ffffffb0;
+}
+
+.event-pass-details {
+  padding: 17px;
+}
+
+.event-pass-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.event-pass-title-row h3 {
+  margin: 0 0 5px;
+  color: #30344a;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.event-pass-title-row > div > span {
+  color: #969bad;
+  font-size: 9px;
+}
+
+.pass-confirmed {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #2d9a72;
+  font-size: 8px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.event-pass-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 17px;
+}
+
+.event-pass-info div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #81869b;
+  font-size: 10px;
+}
+
+.event-pass-info svg {
+  color: #9298ac;
+}
+
+.pass-ticket-number {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px 0;
+  margin-top: 15px;
+  border-top: 1px dashed #e6e8f0;
+  border-bottom: 1px dashed #e6e8f0;
+}
+
+.pass-ticket-number span {
+  color: #a0a4b3;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.pass-ticket-number strong {
+  color: #51566d;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+}
+
+.event-pass-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.pass-view-button {
+  flex: 1;
+  min-height: 37px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 0;
+  border-radius: 8px;
+  background: #6676e8;
+  color: #fff;
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.pass-view-button:hover {
+  background: #5263d4;
+}
+
+.pass-download-button {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #e8eaf2;
+  border-radius: 8px;
+  background: #fff;
+  color: #717990;
+  cursor: pointer;
+}
+
+.pass-download-button:hover {
+  background: #f5f6ff;
+  color: #6676e8;
+}
+
+.hidden-qr {
+  position: absolute;
+  left: -9999px;
+  top: -9999px;
+}
+
+/* Reminder and footer */
+
+.passes-reminder {
+  min-height: 118px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px;
+  margin-bottom: 35px;
+  border-radius: 14px;
+  background: linear-gradient(110deg, #e9edff, #f3edff, #f9edfa);
+}
+
+.reminder-icon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #ffffffa8;
+  color: #7266dc;
+}
+
+.passes-reminder > div:nth-child(2) {
+  flex: 1;
+}
+
+.passes-reminder h3 {
+  margin: 0 0 6px;
+  color: #373956;
+  font-family: "Manrope", sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.passes-reminder p {
+  margin: 0;
+  color: #81849e;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.passes-reminder > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #6264c8;
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.passes-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 18px 0 5px;
+  border-top: 1px solid #e9eaf1;
+  color: #a0a4b3;
+  font-size: 10px;
+}
+
+.passes-footer b {
+  color: #ee8296;
+}
+
+/* Ticket modal */
+
+.pass-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow-y: auto;
+  background: #20243b85;
+  backdrop-filter: blur(5px);
+}
+
+.pass-modal {
+  width: 100%;
+  max-width: 430px;
+  padding: 25px;
+  border: 1px solid #eeeef5;
+  border-radius: 17px;
+  background: #fff;
+  box-shadow: 0 25px 70px #10142b35;
+  animation: passModalIn 0.2s ease;
+}
+
+@keyframes passModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pass-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pass-modal-header > div > span {
+  color: #858aa1;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.pass-modal-header h2 {
+  margin: 7px 0 0;
+  color: #30344a;
+  font-family: "Manrope", sans-serif;
+  font-size: 19px;
+}
+
+.pass-modal-header > button {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #eceef4;
+  border-radius: 9px;
+  background: #fff;
+  color: #777d91;
+  cursor: pointer;
+}
+
+.pass-modal-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px;
+  margin-top: 18px;
+  border-radius: 8px;
+  background: #ecf8f1;
+  color: #2d9870;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.pass-modal-qr {
+  display: flex;
+  justify-content: center;
+  padding: 22px 0;
+}
+
+.pass-modal-info {
+  padding: 16px;
+  border: 1px solid #eceef4;
+  border-radius: 10px;
+  background: #fafbfe;
+}
+
+.pass-modal-info h3 {
+  margin: 0 0 4px;
+  color: #30344a;
+  font-size: 14px;
+}
+
+.pass-modal-info > p {
+  margin: 0 0 16px;
+  color: #8c91a4;
+  font-size: 9px;
+}
+
+.pass-modal-info > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 0;
+  border-top: 1px solid #eceef4;
+}
+
+.pass-modal-info > div span {
+  color: #999daf;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+.pass-modal-info > div strong {
+  color: #50556a;
+  font-size: 9px;
+  text-align: right;
+}
+
+.pass-modal-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+  margin-top: 15px;
+}
+
+.pass-modal-actions button {
+  min-height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 1px solid #e7e9f2;
+  border-radius: 8px;
+  background: #fff;
+  color: #626cda;
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pass-modal-actions button:hover {
+  background: #f3f4ff;
+}
+
+.pass-modal-disclaimer {
+  display: block;
+  margin-top: 15px;
+  color: #a0a4b3;
+  font-size: 9px;
+  text-align: center;
+}
+
+/* Mobile */
+
+.passes-mobile-menu,
+.passes-mobile-close,
+.passes-backdrop {
+  display: none;
+}
+
+@media (max-width: 1100px) {
+  .passes-content {
+    padding-right: 25px;
+    padding-left: 25px;
+  }
+
+  .passes-topbar {
+    padding: 0 25px;
+  }
+
+  .event-pass-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .passes-sidebar {
+    width: 265px;
+    min-width: 265px;
+    position: fixed;
+    left: -280px;
+    top: 0;
+    transition: left 0.25s ease;
+    box-shadow: 10px 0 35px #20243b12;
+  }
+
+  .passes-sidebar.sidebar-open {
+    left: 0;
+  }
+
+  .passes-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 19;
+    background: #20243b65;
+  }
+
+  .passes-mobile-menu,
+  .passes-mobile-close {
+    display: grid;
+    place-items: center;
+    border: 0;
+    background: transparent;
+    color: #555b72;
+    cursor: pointer;
+  }
+
+  .passes-mobile-close {
+    margin-left: auto;
+  }
+
+  .passes-topbar {
+    height: 65px;
+    padding: 0 17px;
+  }
+
+  .passes-topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .passes-topbar-right {
+    gap: 10px;
+  }
+
+  .passes-topbar-right > span {
+    display: none;
+  }
+
+  .passes-content {
+    padding: 27px 17px 20px;
+  }
+
+  .passes-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .student-id-card {
+    grid-template-columns: 1fr 175px;
+  }
+
+  .id-card-left {
+    padding: 18px;
+  }
+
+  .id-card-right {
+    padding: 12px;
+  }
+
+  .id-qr-container canvas {
+    width: 115px !important;
+    height: 115px !important;
+  }
+
+  .id-photo {
+    width: 70px;
+    height: 90px;
+  }
+
+  .id-details h2 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 540px) {
+  .passes-overview {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .passes-overview-card {
+    min-height: 76px;
+  }
+
+  .student-id-card {
+    grid-template-columns: 1fr;
+  }
+
+  .id-card-right {
+    border-left: 0;
+    border-top: 1px solid #ffffff20;
+    padding: 17px;
+  }
+
+  .id-card-body {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .id-photo {
+    width: 65px;
+    height: 80px;
+  }
+
+  .id-details h2 {
+    font-size: 16px;
+  }
+
+  .id-details-grid {
+    gap: 10px;
+  }
+
+  .id-details-grid div strong {
+    font-size: 9px;
+  }
+
+  .id-card-bottom > span {
+    font-size: 6px;
+  }
+
+  .event-pass-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .passes-section-heading {
+    align-items: flex-start;
+  }
+
+  .passes-reminder {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 17px;
+  }
+
+  .passes-reminder > a {
+    margin-left: 61px;
+  }
+
+  .passes-footer {
+    flex-direction: column;
+    font-size: 9px;
+  }
+
+  .pass-modal {
+    padding: 18px;
+  }
+}
+
+/* Print only the student ID */
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+
+  .student-id-card,
+  .student-id-card * {
+    visibility: visible !important;
+  }
+
+  .student-id-card {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}
+
+/* Shared student profile photo styling */
+.events-avatar img,
+.events-top-avatar img,
+.profile-avatar img,
+.topbar-avatar img,
+.help-avatar-small img,
+.help-top-avatar img,
+.passes-avatar img,
+.passes-top-avatar img,
+.id-photo img,
+.student-profile-avatar img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+/* CONSISTENT NAVY ACTIVE SIDEBAR */
+.passes-nav a.active,
+.passes-nav a[aria-current="page"] {
+  background: #17243b !important;
+  color: #ffffff !important;
+  border-radius: 12px;
+  font-weight: 800;
+  box-shadow: inset 3px 0 #d96b4b, 0 5px 14px rgba(23,36,59,.12);
+}
+.passes-nav a.active svg,
+.passes-nav a[aria-current="page"] svg {
+  color: #f1a184 !important;
+}
+
+
+/* Unified CampusConnect sidebar branding */
+.passes-brand-icon {
+  width: 43px;
+  height: 43px;
+  flex: 0 0 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #D96B4B, #ED987A) !important;
+  color: #fff !important;
+  box-shadow: 0 7px 20px rgba(217,107,75,.25);
+}
+
+.passes-brand h2 {
+  font-family: "Manrope", sans-serif;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -.7px;
+}
+
+.passes-brand span {
+  font-size: 8px;
+  letter-spacing: 1.8px;
+  font-weight: 700;
+  color: #929db0;
+}
+
+/* ==========================================
+   CAMPUSCONNECT PREMIUM PASSES THEME
+   ========================================== */
+
+.passes-layout {
+  background: #F7F5F0;
+  color: #17243B;
+}
+
+.passes-heading h1 {
+  color: #17243B;
+}
+
+.passes-overview-card,
+.event-pass-card {
+  border: 1px solid #E9E5DD;
+  border-radius: 16px;
+  box-shadow: 0 5px 18px rgba(23,36,59,.035);
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+
+.passes-overview-card:hover,
+.event-pass-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(23,36,59,.075);
+}
+
+.student-id-card {
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(23,36,59,.16);
+}
+
+.id-card-left {
+  background: linear-gradient(125deg, #17243B 0%, #253650 68%, #40536B 100%);
+}
+
+.id-logo {
+  color: #F3A487;
+}
+
+.id-card-year {
+  color: #F3A487;
+}
+
+.id-card-right {
+  background: #F8E9E2;
+}
+
+.id-qr-container {
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 5px 15px rgba(23,36,59,.08);
+}
+
+.event-pass-card {
+  border-radius: 16px;
+  background: #fff;
+}
+
+.event-pass-banner {
+  background: linear-gradient(112deg, #17243B 0%, #253650 70%, #40536B 100%);
+}
+
+.event-pass-category {
+  color: #F3A487;
+}
+
+.event-pass-symbol {
+  color: #fff;
+}
+
+.pass-view-button {
+  border-radius: 9px;
+  background: #17243B;
+  color: #fff;
+  transition: .2s ease;
+}
+
+.pass-view-button:hover {
+  background: #30435F;
+  transform: translateY(-1px);
+}
+
+.pass-download-button {
+  border-radius: 9px;
+  border: 1px solid #E9E5DD;
+  background: #FBFAF7;
+  color: #526078;
+  transition: .2s ease;
+}
+
+.pass-download-button:hover {
+  border-color: #D96B4B;
+  color: #B65B41;
+  background: #FDF3EF;
+}
+
+.passes-reminder {
+  border: 1px solid #F0D8CE;
+  border-radius: 16px;
+  background: linear-gradient(110deg, #FBF0EA, #FFF9F5);
+}
+
+.passes-reminder h3 {
+  color: #17243B;
+}
+
+.passes-reminder p {
+  color: #7D8795;
+}
+
+.passes-reminder > a {
+  color: #B65B41;
+}
+
+.pass-modal {
+  border: 1px solid #E9E5DD;
+  border-radius: 20px;
+  box-shadow: 0 24px 70px rgba(23,36,59,.2);
+}
+
+.pass-modal-backdrop {
+  background: rgba(18,29,47,.58);
+  backdrop-filter: blur(5px);
+}
+
+@media (max-width: 760px) {
+  .passes-content {
+    padding-left: 17px;
+    padding-right: 17px;
+  }
+
+  .student-id-card {
+    border-radius: 16px;
+  }
+
+  .event-pass-card {
+    border-radius: 14px;
+  }
+}
